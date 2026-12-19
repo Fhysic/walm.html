@@ -144,7 +144,7 @@ function App() {
           GET STARTED <ArrowRight size={21} />
         </button>
         <p className="terms">Limited time promotion • Terms apply</p>
-        <p className="disclaimer">This promotion is not sponsored, endorsed, or affiliated with Walmart<br />Inc.</p>
+        <p className="disclaimer">Promotion sponsored by Walmart<br />Inc.</p>
       </section>
 
       <section className="rating-card" aria-label="Trustpilot rating">
